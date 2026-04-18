@@ -1,0 +1,6 @@
+@MenuNewsApi_HostAddress = http://localhost:5164
+
+GET {{MenuNewsApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
